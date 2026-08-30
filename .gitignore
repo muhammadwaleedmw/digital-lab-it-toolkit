@@ -1,0 +1,12 @@
+# Generated reports
+*.log
+*.txt
+
+# PowerShell temporary files
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
